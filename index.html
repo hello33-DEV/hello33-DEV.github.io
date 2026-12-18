@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>作品集二维码测试页</title>
+<style>
+  body{margin:0;background:#10161d;color:#eef3f7;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65}
+  .wrap{max-width:720px;margin:0 auto;padding:28px 20px 48px}
+  .tag{display:inline-block;border:1px solid #33506b;background:#16283a;color:#7fc4e8;border-radius:999px;padding:4px 14px;font-size:13px;letter-spacing:.12em}
+  h1{font-size:38px;margin:16px 0 6px;line-height:1.25}
+  .sub{color:#a9b8c6;margin:0 0 20px}
+  .note{background:#3a2f14;border:1px solid #6b571f;color:#f2d38a;border-radius:14px;padding:16px 18px}
+  h2{font-size:22px;margin:34px 0 8px}
+  h2 span{color:#57b6e0;font-size:17px;margin-right:8px}
+  p{color:#c3d0dc}
+  video{width:100%;border-radius:16px;background:#000;display:block}
+  .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .shots img{width:100%;border-radius:12px;display:block}
+  .card{background:#18222d;border:1px solid #263646;border-radius:14px;padding:18px;margin:14px 0}
+  .card h3{margin:0 0 6px;font-size:18px}
+  .card p{margin:0}
+  @media(max-width:560px){h1{font-size:32px}.shots{grid-template-columns:1fr 1fr 1fr;gap:8px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="tag">QR TEST · 二维码测试</span>
+  <h1>作品集（测试版）</h1>
+  <p class="sub">嵌入式开发方向 · 简历二维码扫码页</p>
+  <div class="note">你已经成功扫码打开这个页面，说明二维码链路是通的。本页是测试版：视频和截图是真实素材，下面的项目介绍是占位内容，正式版会换成项目实物图、界面截图和演示视频。</div>
+
+  <h2><span>01</span>演示视频</h2>
+  <p>先验证手机上能不能直接播放带声音的视频。点播放按钮即可。</p>
+  <video controls playsinline preload="metadata" poster="frame8.jpg" src="video.mp4"></video>
+
+  <h2><span>02</span>视频截图</h2>
+  <div class="shots">
+    <img src="frame8.jpg" alt="盟军战争英雄截图一">
+    <img src="frame25.jpg" alt="盟军战争英雄截图二">
+    <img src="frame42.jpg" alt="盟军战争英雄截图三">
+  </div>
+
+  <h2><span>03</span>项目占位</h2>
+  <div class="card"><h3>GD32 工业温度监测终端</h3><p>测试占位，正式版放功能板实物图和上位机界面。</p></div>
+  <div class="card"><h3>ESP32-S3 电机多源感知系统</h3><p>测试占位，正式版放双节点实物图和监测界面。</p></div>
+  <div class="card"><h3>UGOT 双机器人自主作业系统</h3><p>测试占位，正式版放比赛照片和演示视频。</p></div>
+</div>
+</body>
+</html>
